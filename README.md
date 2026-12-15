@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Jhonatan Favoreto 👋
+# Hi, I'm Jhonatan Henrique Favoreto 👋
 
 **Software Developer | Front-end & Full Stack (Internship / Junior)**  
 📍 Valinhos, SP – Brazil
